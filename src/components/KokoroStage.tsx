@@ -421,7 +421,8 @@ function drawHero(gender: KokoroGender, mood: KokoroMood) {
     : 'animate-kokoro-breathe';
 
   return (
-    <g transform="translate(210, 134)" className={bodyAnimClass}>
+    <g transform="translate(210, 134)">
+      <g className={bodyAnimClass}>
       {/* Floor shadow */}
       <ellipse cx="0" cy="86" rx="34" ry="7" fill="#000000" opacity="0.45" />
 
@@ -567,6 +568,7 @@ function drawHero(gender: KokoroGender, mood: KokoroMood) {
       ) : (
         <path d="M -7 -22 Q 0 -16 7 -22" fill="none" stroke={strokeColor} strokeWidth="2.4" strokeLinecap="round" />
       )}
+      </g>
     </g>
   );
 }
