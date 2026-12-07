@@ -1,1 +1,84 @@
 @import "tailwindcss";
+
+@keyframes kokoro-breathe {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes kokoro-speak-arm {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-14deg);
+  }
+}
+
+@keyframes kokoro-bounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  40% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes kokoro-radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes kokoro-cloud-drift {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(12px);
+  }
+}
+
+@keyframes kokoro-eq-bar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-kokoro-breathe {
+  animation: kokoro-breathe 3s ease-in-out infinite;
+}
+
+.animate-kokoro-speak-arm {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: kokoro-speak-arm 0.55s ease-in-out infinite;
+}
+
+.animate-kokoro-bounce {
+  animation: kokoro-bounce 0.8s ease-in-out infinite;
+}
+
+.animate-kokoro-radar {
+  transform-origin: center;
+  animation: kokoro-radar-sweep 4s linear infinite;
+}
+
+.animate-kokoro-cloud {
+  animation: kokoro-cloud-drift 7s ease-in-out infinite;
+}
+
+.animate-kokoro-eq {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: kokoro-eq-bar 0.5s ease-in-out infinite;
+}
